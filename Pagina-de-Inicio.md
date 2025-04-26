@@ -4,7 +4,7 @@
 
 En este Wiki encontrarás toda la documentación relacionada con el proyecto, incluyendo:
 
-## 📚 Secciones disponibles
+## Secciones disponibles
 
 - [Características del Producto](./Características-del-Producto)
 - [Roadmap de PianoRise](./Roadmap-de-PianoRise)
