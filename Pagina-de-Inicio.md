@@ -21,7 +21,7 @@ Desarrollar una **plataforma web interactiva** que permita el aprendizaje autón
 
 - **Backend:** ASP.NET (MVC) - .NET Framework
 - **Frontend:** ASP.NET MVC (con Razor) + Tailwind CSS
-- **Reconocimiento de notas:** Módulo adicional en Python
+- **Reconocimiento de notas:** Módulo adicional en Python con Flask (Frontend y Backend)
 - **Base de datos:** PostgreSQL en la nube
 - **Hosting:** Azure App Service
 
