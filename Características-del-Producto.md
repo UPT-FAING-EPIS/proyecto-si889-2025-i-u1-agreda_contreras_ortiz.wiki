@@ -4,5 +4,5 @@
 - Creación de aulas por parte del docente.
 - Selección de canciones desde un repertorio preestablecido.
 - Seguimiento del progreso de los alumnos.
-- Reconocimiento de notas musicales usando IA.
+- Reconocimiento de notas musicales.
 - Administración de usuarios por parte del administrador general.
