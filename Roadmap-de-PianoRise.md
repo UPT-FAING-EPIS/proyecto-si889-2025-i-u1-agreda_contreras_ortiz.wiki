@@ -1,4 +1,4 @@
-# 🛣️ Roadmap del Proyecto - PianoRise
+# Roadmap del Proyecto - PianoRise
 
 | Fecha           | Actividad / Módulo                                   | Descripción                                                                 |
 |----------------|--------------------------------------------------------|-----------------------------------------------------------------------------|
